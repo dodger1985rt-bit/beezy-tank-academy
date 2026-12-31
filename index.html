@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#18251d">
+  <meta name="description" content="Beezy's fun Battlefield 6 PS5 tank driver training academy.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>Beezy's Tank Academy</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">BA</span><div><strong>BEEZY'S TANK ACADEMY</strong><small>Battlefield 6 · PS5 driver school</small></div></div>
+    <div class="rank-pill"><span>★</span> <span id="rankName">CADET</span></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">RECRUITMENT OFFICE · EST. RIGHT NOW</p>
+        <h1>Less sightseeing.<br><em>More tanking.</em></h1>
+        <p>Welcome, Beezy. Your mission is to become a reliable, hard-to-kill tank driver. Dodger is watching. Try not to embarrass the regiment.</p>
+        <button class="primary" data-go="training">START TRAINING <span>→</span></button>
+      </div>
+      <div class="hero-art" aria-label="Armoured tank illustration">
+        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="tank"><div class="barrel"></div><div class="turret"></div><div class="hull"></div><div class="track"></div><div class="wheels">● ● ● ● ●</div></div>
+        <div class="dust dust-one"></div><div class="dust dust-two"></div>
+        <span class="art-label">DRIVER · CLASS B</span>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Training progress">
+      <div class="stat"><span class="stat-icon">⚡</span><strong id="xp">0</strong><small>TRAINING XP</small></div>
+      <div class="stat"><span class="stat-icon">🎯</span><strong id="completed">0/6</strong><small>LESSONS PASSED</small></div>
+      <div class="stat"><span class="stat-icon">🛡️</span><strong id="streak">0</strong><small>MISSIONS CLEARED</small></div>
+    </section>
+
+    <nav class="tabs" aria-label="Academy sections">
+      <button class="tab active" data-tab="briefing">HQ Briefing</button>
+      <button class="tab" data-tab="training">Training</button>
+      <button class="tab" data-tab="missions">Missions</button>
+      <button class="tab" data-tab="garage">Garage</button>
+    </nav>
+
+    <section id="briefing" class="panel active">
+      <div class="section-heading"><div><p class="eyebrow">TODAY'S ORDERS</p><h2>Driver's briefing</h2></div><span class="stamp">CLASSIFIED<br>ISH</span></div>
+      <div class="brief-card">
+        <div class="brief-number">01</div><div><h3>Stay alive. Stay useful.</h3><p>Your job isn't to charge into the middle of the map. Keep useful cover nearby, watch the flanks and make every move with a way out.</p></div>
+      </div>
+      <div class="brief-card">
+        <div class="brief-number">02</div><div><h3>Move with a purpose.</h3><p>Use short advances between safe positions. Stop in a place where you can support your team without exposing your whole tank.</p></div>
+      </div>
+      <div class="brief-card">
+        <div class="brief-number">03</div><div><h3>Know when to leave.</h3><p>If armour is low, the route is blocked or several enemies have eyes on you, disengage. A living tank can fight again.</p></div>
+      </div>
+      <div class="instructor-note"><span>📢 INSTRUCTOR DODGER SAYS</span><p>“A tank is not a taxi. Stop driving straight at every red marker, Beezy.”</p></div>
+      <button class="primary full" data-go="training">Report for training →</button>
+    </section>
+
+    <section id="training" class="panel">
+      <div class="section-heading"><div><p class="eyebrow">DRIVER DEVELOPMENT</p><h2>Training modules</h2></div><span class="level">INTERMEDIATE</span></div>
+      <p class="muted">Six practical lessons. Read the drill, try it in a match, then mark it passed.</p>
+      <div id="lessonList" class="lesson-list"></div>
+      <div id="lessonDetail" class="lesson-detail hidden"></div>
+    </section>
+
+    <section id="missions" class="panel">
+      <div class="section-heading"><div><p class="eyebrow">FIELD EXERCISES</p><h2>Daily missions</h2></div><span class="mission-icon">⚑</span></div>
+      <p class="muted">Pick a challenge and complete it in a real match. These are self-reported training goals, not automatic game tracking.</p>
+      <div id="missionList" class="mission-list"></div>
+      <div class="instructor-note warning"><span>⚠ FIELD RULE</span><p>Don't chase a challenge if it means throwing the match. Smart survival counts as good tanking.</p></div>
+    </section>
+
+    <section id="garage" class="panel">
+      <div class="section-heading"><div><p class="eyebrow">VEHICLE KNOWLEDGE</p><h2>Driver's garage</h2></div><span class="garage-icon">⚙</span></div>
+      <div class="garage-card">
+        <div class="garage-top"><span>MAIN BATTLE TANK</span><span class="online">● READY</span></div>
+        <div class="garage-illustration">▰━━━━━━◉</div>
+        <h3>Know your controls</h3>
+        <p>Battlefield vehicle layouts can change with control presets and custom bindings. Use this as a checklist, then confirm each action in the PS5 game's controller settings.</p>
+        <div class="control-list">
+          <div><b>Left stick</b><span>Movement / steering</span></div>
+          <div><b>Right stick</b><span>Turret / camera aim</span></div>
+          <div><b>R2 / L2</b><span>Common fire / aim or zoom functions</span></div>
+          <div><b>Triangle</b><span>Often used to change seat or equipment</span></div>
+          <div><b>D-pad</b><span>Context actions / vehicle functions</span></div>
+        </div>
+        <p class="fineprint">Important: these are general controller prompts, not a guaranteed Battlefield 6 vehicle mapping. The in-game Vehicle Controls screen is the authority.</p>
+      </div>
+      <h3 class="subhead">Pre-drive checklist</h3>
+      <div class="checklist">
+        <label><input type="checkbox"> I know how to reverse and turn safely.</label>
+        <label><input type="checkbox"> I know how to switch camera views.</label>
+        <label><input type="checkbox"> I know how to change seats / weapons.</label>
+        <label><input type="checkbox"> I know how to repair or request repairs.</label>
+        <label><input type="checkbox"> I checked my own button bindings.</label>
+      </div>
+    </section>
+
+    <footer><span>BE ALERT · BE USEFUL · DON'T BE A TARGET</span><small>Unofficial fan-made training companion. Not affiliated with EA or Battlefield.</small><button id="resetProgress" class="text-button">Reset training progress</button></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
